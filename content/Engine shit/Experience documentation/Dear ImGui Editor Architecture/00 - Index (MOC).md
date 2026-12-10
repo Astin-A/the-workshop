@@ -101,10 +101,10 @@ graph TD
 - [[08.02 Console Window (Rich Text Logging)]]
 - [[08.03 Asset Browser (List, Grid, Menus)]]
 - [[08.04 Inspector (Dynamic Data Binding)]]
-- [[08.05 Hierarchy & Outliner]]
+- [[08.05 Hierarchy & Outliner (Recursive Tree)]]
 - [[08.06 Performance Overlay (Live Metrics)]]
 - [[08.07 Settings Window]]
-- [[08.08 About Dialog & Splash Sequence]]
+- [[08.08 Splash Sequence & About Dialog]]
 
 ### 09. Console & Command Systems
 - [[09.01 Command Registry Pattern]]
@@ -112,14 +112,15 @@ graph TD
 - [[09.03 Command History Navigation]]
 - [[09.04 Variable Introspection (EVal)]]
 - [[09.05 Thread-Safe Logging for Console]]
-- [[09.06 Console Filtering & Search]]
+- [[09.06 Console Output Filtering & Auto-Scroll]]
 
 ### 10. Input & Interaction
 - [[10.01 Keyboard Shortcut System]]
 - [[10.02 Mouse Routing & Focus Management]]
 - [[10.03 Clipboard Integration]]
 - [[10.04 Drag-and-Drop Payloads]]
-- [[10.05 Command Palette (Ctrl+Shift+P)]]
+- [[10.05 Input Context & Modal Blocking]]
+
 
 ### 11. Platform & Diagnostics
 - [[11.01 Per-Monitor DPI & Layout]]
